@@ -13,7 +13,8 @@ document.querySelectorAll('[data-category]').forEach(btn=>btn.addEventListener('
 document.querySelector('#hero-search').addEventListener('submit',e=>{e.preventDefault();const q=document.querySelector('#search-input').value.trim();if(!q){notify('Contanos qué necesitás resolver');return}filterProducts(q,'search')});
 document.querySelectorAll('[data-query]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelector('#search-input').value=btn.dataset.query;filterProducts(btn.dataset.query,'search')}));
 document.querySelectorAll('.product-card-head button').forEach(btn=>btn.addEventListener('click',()=>{btn.textContent=btn.textContent==='♥'?'♡':'♥';notify(btn.textContent==='♥'?'Solución guardada':'Solución eliminada')}));
-document.querySelectorAll('.outline-button').forEach(btn=>btn.addEventListener('click',()=>notify('Ficha de producto disponible próximamente')));
+document.querySelectorAll('.buy-button').forEach(btn=>btn.addEventListener('click',()=>notify(`${btn.dataset.product}: selección agregada`)));
+document.querySelectorAll('.demo-clip').forEach(clip=>clip.addEventListener('click',()=>{clip.classList.remove('playing');void clip.offsetWidth;clip.classList.add('playing');notify('Reproduciendo demostración');setTimeout(()=>clip.classList.remove('playing'),4200)}));
 document.querySelector('.light-button').addEventListener('click',()=>notify('Te conectaremos con un especialista'));
 document.querySelector('.menu-button').addEventListener('click',e=>{const open=e.currentTarget.getAttribute('aria-expanded')==='true';e.currentTarget.setAttribute('aria-expanded',String(!open));document.querySelector('.desktop-nav').classList.toggle('mobile-open',!open)});
 
