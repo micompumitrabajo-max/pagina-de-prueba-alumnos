@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexo Software conecta empresas, comercios y personas con soluciones digitales verificadas.">
+  <title>Nexo Software — Soluciones que trabajan con vos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Nexo Software, inicio">
+      <span class="brand-mark">N</span><span>Nexo<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#soluciones">Soluciones</a><a href="#catalogo">Catálogo</a><a href="#empresas">Para empresas</a><a href="#confianza">Por qué Nexo</a>
+    </nav>
+    <div class="header-actions"><button class="text-button">Ingresar</button><a class="button button-small" href="#catalogo">Explorar software</a></div>
+    <button class="menu-button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> Software verificado, decisiones simples</span>
+        <h1>El software correcto para <em>tu forma de trabajar.</em></h1>
+        <p class="hero-lead">Encontrá soluciones confiables para hacer crecer tu empresa, ordenar tu comercio o simplificar tu día. Sin lenguaje técnico y con ayuda cuando la necesitás.</p>
+        <form class="hero-search" id="hero-search">
+          <span aria-hidden="true">⌕</span>
+          <label class="sr-only" for="search-input">¿Qué necesitás resolver?</label>
+          <input id="search-input" type="search" placeholder="Ej: controlar stock, facturar, organizar turnos...">
+          <button type="submit">Buscar solución</button>
+        </form>
+        <div class="popular-searches"><span>Búsquedas populares:</span><button data-query="facturación">Facturación</button><button data-query="seguridad">Seguridad</button><button data-query="ventas">Ventas</button></div>
+      </div>
+      <div class="hero-visual" aria-label="Vista previa del catálogo Nexo">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-tag tag-one"><span>✓</span> Proveedores verificados</div>
+        <div class="floating-tag tag-two"><span>★</span> 4.9 satisfacción</div>
+        <div class="dashboard-card">
+          <div class="dashboard-top"><div><small>Tu selección</small><strong>Soluciones para crecer</strong></div><span class="mini-avatar">NS</span></div>
+          <div class="dashboard-tabs"><span class="active">Recomendadas</span><span>Recientes</span></div>
+          <article class="mini-product"><div class="product-icon mint">V</div><div><strong>Venta Simple</strong><small>Stock y punto de venta</small></div><b>4.9 ★</b></article>
+          <article class="mini-product"><div class="product-icon peach">F</div><div><strong>Factura Ya</strong><small>Facturación para comercios</small></div><b>4.8 ★</b></article>
+          <article class="mini-product"><div class="product-icon violet">O</div><div><strong>Ordena</strong><small>Gestión de equipos</small></div><b>4.7 ★</b></article>
+          <button class="dashboard-cta">Ver mi selección</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience-section" id="soluciones">
+      <div class="section-heading"><span class="kicker">EMPEZÁ POR VOS</span><h2>¿Para quién buscás una solución?</h2><p>Te mostramos herramientas pensadas para tu realidad, presupuesto y forma de trabajar.</p></div>
+      <div class="audience-grid">
+        <button class="audience-card" data-audience="empresa"><span class="audience-icon">▦</span><span><strong>Para mi empresa</strong><small>Equipos, procesos y crecimiento</small></span><b>Ver opciones</b></button>
+        <button class="audience-card featured" data-audience="comercio"><span class="audience-icon">⌂</span><span><strong>Para mi comercio</strong><small>Ventas, stock y clientes</small></span><b>Ver opciones</b></button>
+        <button class="audience-card" data-audience="personal"><span class="audience-icon">◉</span><span><strong>Para uso personal</strong><small>Productividad y creatividad</small></span><b>Ver opciones</b></button>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <div class="section-heading row-heading"><div><span class="kicker">EXPLORÁ POR NECESIDAD</span><h2>Todo lo que necesitás, en un solo lugar</h2></div><a href="#catalogo">Ver todas las categorías</a></div>
+      <div class="category-grid">
+        <button data-category="ventas"><span class="category-symbol coral">↗</span><strong>Ventas y clientes</strong><small>CRM, tiendas y atención</small></button>
+        <button data-category="facturación"><span class="category-symbol gold">▤</span><strong>Facturación</strong><small>Pagos y contabilidad</small></button>
+        <button data-category="gestión"><span class="category-symbol blue">✓</span><strong>Gestión</strong><small>Proyectos y equipos</small></button>
+        <button data-category="seguridad"><span class="category-symbol green">◇</span><strong>Seguridad</strong><small>Protección y respaldo</small></button>
+        <button data-category="diseño"><span class="category-symbol violet-bg">✦</span><strong>Diseño</strong><small>Contenido y creatividad</small></button>
+        <button data-category="productividad"><span class="category-symbol sky">⌁</span><strong>Productividad</strong><small>Tiempo y automatización</small></button>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-heading row-heading"><div><span class="kicker">SELECCIÓN NEXO</span><h2>Soluciones recomendadas</h2><p>Opciones claras, evaluadas y listas para empezar.</p></div><div class="filter-pills" role="group" aria-label="Filtrar catálogo"><button class="active" data-filter="todos">Todas</button><button data-filter="empresa">Empresa</button><button data-filter="comercio">Comercio</button><button data-filter="personal">Personal</button></div></div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-audience="comercio" data-search="venta simple stock punto de venta comercio ventas"><span class="product-badge">Más elegido</span><div class="product-card-head"><div class="product-icon mint large">V</div><button aria-label="Guardar Venta Simple">♡</button></div><h3>Venta Simple</h3><p>Controlá ventas, caja y stock desde cualquier dispositivo.</p><div class="chips"><span>Comercio</span><span>Web</span></div><div class="rating"><strong>4.9 ★</strong><span>128 opiniones</span></div><div class="price"><span>Desde</span><strong>$12.900<small>/mes</small></strong></div><button class="outline-button">Ver solución</button></article>
+        <article class="product-card" data-audience="comercio empresa" data-search="factura ya facturación pagos contabilidad empresa comercio"><div class="product-card-head"><div class="product-icon peach large">F</div><button aria-label="Guardar Factura Ya">♡</button></div><h3>Factura Ya</h3><p>Emití comprobantes y seguí tus cobros sin complicaciones.</p><div class="chips"><span>Empresa</span><span>Comercio</span></div><div class="rating"><strong>4.8 ★</strong><span>94 opiniones</span></div><div class="price"><span>Desde</span><strong>$9.500<small>/mes</small></strong></div><button class="outline-button">Ver solución</button></article>
+        <article class="product-card" data-audience="empresa" data-search="ordena gestión proyectos equipos productividad empresa"><span class="product-badge dark">Equipos</span><div class="product-card-head"><div class="product-icon violet large">O</div><button aria-label="Guardar Ordena">♡</button></div><h3>Ordena</h3><p>Organizá proyectos, tareas y conversaciones en un mismo lugar.</p><div class="chips"><span>Empresa</span><span>Equipos</span></div><div class="rating"><strong>4.7 ★</strong><span>211 opiniones</span></div><div class="price"><span>Desde</span><strong>$7.800<small>/usuario</small></strong></div><button class="outline-button">Ver solución</button></article>
+        <article class="product-card" data-audience="personal empresa" data-search="escudo seguridad antivirus respaldo protección personal empresa"><div class="product-card-head"><div class="product-icon blue-bg large">E</div><button aria-label="Guardar Escudo">♡</button></div><h3>Escudo</h3><p>Protección simple para tus equipos, archivos y contraseñas.</p><div class="chips"><span>Personal</span><span>Seguridad</span></div><div class="rating"><strong>4.9 ★</strong><span>76 opiniones</span></div><div class="price"><span>Desde</span><strong>$4.200<small>/mes</small></strong></div><button class="outline-button">Ver solución</button></article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No encontramos una coincidencia exacta. Probá con otra necesidad.</p>
+    </section>
+
+    <section class="business-section" id="empresas">
+      <div class="business-panel"><div><span class="kicker light">SOLUCIONES PARA EQUIPOS</span><h2>Menos tiempo eligiendo.<br>Más tiempo creciendo.</h2><p>Contanos qué necesitás y te ayudamos a comparar, contratar e implementar la mejor opción para tu equipo.</p><ul><li>Asesoramiento sin costo</li><li>Precios por volumen</li><li>Implementación acompañada</li></ul><button class="button light-button">Hablar con un especialista</button></div><div class="business-art"><div class="art-card card-a"><span>AH</span><b>Analítica</b><small>+24% este mes</small></div><div class="art-card card-b"><span>12</span><b>Tu equipo</b><small>Todo conectado</small></div><div class="art-center">N</div></div></div>
+    </section>
+
+    <section class="trust-section" id="confianza">
+      <div class="section-heading"><span class="kicker">COMPRÁ CON TRANQUILIDAD</span><h2>Elegir software no debería ser difícil</h2></div>
+      <div class="trust-grid"><article><span>✓</span><h3>Proveedores verificados</h3><p>Revisamos identidad, producto y soporte antes de publicar.</p></article><article><span>♢</span><h3>Precios transparentes</h3><p>Sabés cuánto cuesta y qué incluye antes de contratar.</p></article><article><span>☺</span><h3>Ayuda humana</h3><p>Personas reales para acompañarte en cada decisión.</p></article><article><span>↺</span><h3>Compra protegida</h3><p>Pagos seguros y condiciones claramente explicadas.</p></article></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">N</span><span>Nexo<span class="brand-dot">.</span></span></a><p>Software que trabaja con vos.</p><nav><a href="#catalogo">Catálogo</a><a href="#empresas">Empresas</a><a href="#confianza">Confianza</a></nav><small>© 2026 Nexo Software. Diseño demostrativo.</small></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
