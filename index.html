@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NexoSoft: descubrí software confiable para empresas, comercios y profesionales independientes.">
+  <title>NexoSoft — Software que hace avanzar tu negocio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="NexoSoft, inicio">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>Nexo<span>Soft</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#catalogo">Explorar software</a>
+      <a href="#empresas">Para empresas</a>
+      <a href="#publicar">Publicar software</a>
+    </nav>
+    <div class="header-actions">
+      <a class="login-link" href="#publicar">Ingresar</a>
+      <a class="button button-small button-dark" href="#publicar">Publicar solución</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> El catálogo de software para crecer</p>
+        <h1>Encontrá el software que <em>hace avanzar</em> tu negocio.</h1>
+        <p class="hero-text">Soluciones claras para empresas, comercios y personas que quieren trabajar mejor. Compará, elegí y empezá sin vueltas.</p>
+        <form class="search-box" id="search-form">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="¿Qué necesitás resolver?" aria-label="Buscar software">
+          <button class="button button-primary" type="submit">Buscar</button>
+        </form>
+        <div class="popular-searches">
+          <span>Popular:</span>
+          <button type="button" data-search="gestión">Gestión</button>
+          <button type="button" data-search="ventas">Ventas</button>
+          <button type="button" data-search="marketing">Marketing</button>
+          <button type="button" data-search="stock">Stock</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-panel panel-main">
+          <div class="panel-top"><span class="window-dots">•••</span><span>soluciones para vos</span><span>↗</span></div>
+          <div class="hero-stat"><span class="stat-icon">✦</span><div><strong>+2.400</strong><small>soluciones activas</small></div></div>
+          <div class="mini-bars"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="hero-tags"><span>Para equipos</span><span>Verificado</span></div>
+        </div>
+        <div class="floating-card floating-card-top"><span class="floating-icon icon-gold">↗</span><div><strong>Crecer</strong><small>sin complicarte</small></div></div>
+        <div class="floating-card floating-card-bottom"><span class="floating-icon icon-dark">✓</span><div><strong>Elegido por</strong><small>negocios reales</small></div></div>
+        <span class="shape shape-gold"></span><span class="shape shape-teal"></span>
+      </div>
+    </section>
+
+    <section class="trust-strip" id="empresas">
+      <p>Una mejor herramienta puede cambiar la forma de trabajar.</p>
+      <div class="trust-items"><span>▦ Más de 2.400 soluciones</span><span>◉ Opciones para cada presupuesto</span><span>✓ Proveedores verificados</span></div>
+    </section>
+
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div><p class="eyebrow">Explorá a tu manera</p><h2>Soluciones para cada momento</h2></div>
+        <a class="text-link" href="#catalogo">Ver todo <span>↗</span></a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="all"><span class="category-symbol symbol-teal">✦</span><strong>Todo el catálogo</strong><small>2.400+ soluciones</small></button>
+        <button class="category-card" data-category="gestion"><span class="category-symbol symbol-gold">▦</span><strong>Gestión</strong><small>Administración y equipos</small></button>
+        <button class="category-card" data-category="ventas"><span class="category-symbol symbol-coral">↗</span><strong>Ventas</strong><small>Clientes y crecimiento</small></button>
+        <button class="category-card" data-category="operaciones"><span class="category-symbol symbol-lilac">◌</span><strong>Operaciones</strong><small>Ordená tu negocio</small></button>
+        <button class="category-card" data-category="creatividad"><span class="category-symbol symbol-blue">◇</span><strong>Creatividad</strong><small>Diseño y contenido</small></button>
+      </div>
+    </section>
+
+    <section class="section featured-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Una selección para empezar</p><h2>Soluciones destacadas</h2></div>
+        <div class="filter-tabs" role="group" aria-label="Filtrar por tipo de cliente">
+          <button class="filter-tab active" data-audience="all">Todas</button>
+          <button class="filter-tab" data-audience="empresa">Empresas</button>
+          <button class="filter-tab" data-audience="pequeno">Comercios</button>
+          <button class="filter-tab" data-audience="individual">Individual</button>
+        </div>
+      </div>
+      <div class="software-grid" id="software-grid">
+        <article class="software-card" data-category="gestion" data-audience="empresa pequeno">
+          <div class="card-image image-olive"><span class="product-logo logo-n">N</span><span class="card-badge">Verificado</span><span class="card-arrow">↗</span><div class="image-lines"></div></div>
+          <div class="card-content"><div class="card-meta"><span>Gestión</span><span>★ 4.9</span></div><h3>Northstar</h3><p>El centro de operaciones para equipos que necesitan claridad.</p><div class="card-footer"><span>Desde <strong>$18</strong> / mes</span><a href="#publicar">Ver solución</a></div></div>
+        </article>
+        <article class="software-card" data-category="ventas" data-audience="empresa pequeno individual">
+          <div class="card-image image-lilac"><span class="product-logo logo-c">C</span><span class="card-badge">Más elegido</span><span class="card-arrow">↗</span><div class="image-sparkle">✦</div></div>
+          <div class="card-content"><div class="card-meta"><span>Ventas</span><span>★ 4.8</span></div><h3>Closer</h3><p>Convertí oportunidades en relaciones que duran.</p><div class="card-footer"><span>Plan gratuito</span><a href="#publicar">Ver solución</a></div></div>
+        </article>
+        <article class="software-card" data-category="operaciones" data-audience="pequeno empresa">
+          <div class="card-image image-sand"><span class="product-logo logo-s">S</span><span class="card-badge">Para comercios</span><span class="card-arrow">↗</span><div class="image-grid"></div></div>
+          <div class="card-content"><div class="card-meta"><span>Operaciones</span><span>★ 4.7</span></div><h3>Stockwise</h3><p>Inventario simple para saber qué entra, qué sale y qué sigue.</p><div class="card-footer"><span>Desde <strong>$9</strong> / mes</span><a href="#publicar">Ver solución</a></div></div>
+        </article>
+        <article class="software-card" data-category="creatividad" data-audience="individual pequeno">
+          <div class="card-image image-sky"><span class="product-logo logo-m">M</span><span class="card-badge">Nuevo</span><span class="card-arrow">↗</span><div class="image-wave"></div></div>
+          <div class="card-content"><div class="card-meta"><span>Creatividad</span><span>★ 4.9</span></div><h3>Marea</h3><p>Creá piezas que se sienten tan bien como se ven.</p><div class="card-footer"><span>Plan gratuito</span><a href="#publicar">Ver solución</a></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No encontramos soluciones con esos filtros. Probá otra búsqueda.</p>
+    </section>
+
+    <section class="audience-section section">
+      <div class="audience-copy"><p class="eyebrow">Hecho para tu realidad</p><h2>La herramienta correcta depende de cómo trabajás.</h2><p>Encontrá opciones pensadas para tu tamaño, tu presupuesto y tus objetivos. Sin lenguaje técnico innecesario.</p><a class="button button-dark" href="#catalogo">Explorar por necesidad <span>↗</span></a></div>
+      <div class="audience-cards">
+        <div class="audience-card audience-company"><span class="audience-number">01</span><div><span class="audience-icon">▦</span><h3>Empresas</h3><p>Escalá procesos, integrá equipos y tomá decisiones con datos.</p></div><span class="corner-arrow">↗</span></div>
+        <div class="audience-card audience-shop"><span class="audience-number">02</span><div><span class="audience-icon">⌂</span><h3>Comercios y locales</h3><p>Vendé, organizá tu stock y atendé mejor desde un solo lugar.</p></div><span class="corner-arrow">↗</span></div>
+        <div class="audience-card audience-solo"><span class="audience-number">03</span><div><span class="audience-icon">✦</span><h3>Profesionales</h3><p>Más foco para hacer tu trabajo y menos tiempo resolviendo lo demás.</p></div><span class="corner-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="publish-section" id="publicar">
+      <div><p class="eyebrow eyebrow-light">¿Creaste una solución?</p><h2>Llevála a quienes la necesitan.</h2><p>Publicá tu software en NexoSoft y empezá a encontrar clientes que buscan exactamente lo que ofrecés.</p></div>
+      <a class="button button-light" href="mailto:hola@nexosoft.example">Quiero publicar <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span><span>Nexo<span>Soft</span></span></a><p>Software claro para negocios que avanzan.</p><div><a href="#catalogo">Catálogo</a><a href="#empresas">Para empresas</a><a href="#publicar">Publicar</a></div><small>© 2026 NexoSoft</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
